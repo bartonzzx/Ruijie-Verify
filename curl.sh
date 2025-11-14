@@ -1,0 +1,17 @@
+curl 'https://zz.xtu.edu.cn/eportal/workFlow/getCurrentNode' \
+  -H 'Accept: application/json, text/plain, */*' \
+  -H 'Accept-Language: zh-CN' \
+  -H 'Connection: keep-alive' \
+  -H 'Content-Type: application/json' \
+  -b 'JSESSIONID=EACF151F559F370DA73F45190FDC3D27; ab.storage.userId.f9c2b69f-2136-44e0-a55a-dff72d99aa19=g%3AXuR1m3ddECPX04lwnlsWU9zr12o1%7Ce%3Aundefined%7Cc%3A1747066729367%7Cl%3A1747066729369; ab.storage.deviceId.f9c2b69f-2136-44e0-a55a-dff72d99aa19=g%3A4dbec83a-274b-b1a1-067b-fcd9e9163390%7Ce%3Aundefined%7Cc%3A1747066729370%7Cl%3A1747066729370; ab.storage.sessionId.f9c2b69f-2136-44e0-a55a-dff72d99aa19=g%3A4b8041f0-be3a-02f2-eaec-9e3eba141bdd%7Ce%3A1747068529372%7Cc%3A1747066729368%7Cl%3A1747066729372; fid=35378; xxtenc=7b15a36f107987e2df7e1195833ccbdb' \
+  -H 'Origin: https://zz.xtu.edu.cn' \
+  -H 'Referer: https://zz.xtu.edu.cn/portal/entry/pc/authenticate;flowParams=undefined;from=' \
+  -H 'Sec-Fetch-Dest: empty' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36' \
+  -H 'isPortal: true' \
+  -H 'sec-ch-ua: "Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  --data-raw '{"sessionId":"bd05a4c24e3e","flowKey":"portal_auth"}'
